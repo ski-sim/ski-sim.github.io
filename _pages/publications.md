@@ -30,6 +30,6 @@ nav_order: 2
 
 <h2 class="preprint-section">Preprints</h2>
 
-{% bibliography --query @*[abbr=Preprint] %}
+{% bibliography --query @*[abbr=Preprint] --group_by none %}
 
 </div>
