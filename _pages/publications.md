@@ -28,7 +28,7 @@ nav_order: 2
 
 {% bibliography --query @*[abbr!=Preprint] %}
 
-<h2 class="year">Preprints</h2>
+<h2 class="preprint-section">Preprints</h2>
 
 {% bibliography --query @*[abbr=Preprint] %}
 
