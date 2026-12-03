@@ -72,6 +72,12 @@ cv:
         summary: "IE251: Manufacturing Process Innovation"
 
     Publications:
+      - title: "Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance"
+        authors:
+          - "Jiwon Jeong*, Kyuil Sim*, Hyeongyu Kang*, Donghee Han, Jaewoo Lee, Taeyoung Yun, Mun Yong Yi, Jinkyoo Park"
+        publisher: "AAAI"
+        releaseDate: 2027
+
       - title: "Noise-Space Reward Alignment for Few-Step Generative Models"
         authors:
           - "Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park"
