@@ -34,3 +34,7 @@
 "ICML (WS)":
   url: https://icml.cc/
   color: "#6A1B9A"
+
+"AAAI":
+  url: https://aaai.org/conference/aaai/aaai-27/
+  color: "#6A1B9A"
