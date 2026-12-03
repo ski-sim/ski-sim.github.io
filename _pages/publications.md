@@ -26,12 +26,10 @@ nav_order: 2
 
 <div class="publications">
 
-<h2 class="year">Conference & Journal Papers</h2>
-
-{% bibliography --query @*[abbr!=arXiv] %}
+{% bibliography --query @*[abbr!=Preprint] %}
 
 <h2 class="year">Preprints</h2>
 
-{% bibliography --query @*[abbr=arXiv] %}
+{% bibliography --query @*[abbr=Preprint] %}
 
 </div>

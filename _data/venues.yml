@@ -38,3 +38,7 @@
 "AAAI":
   url: https://aaai.org/conference/aaai/aaai-27/
   color: "#6A1B9A"
+
+"Preprint":
+  color: "#000000"
+  no_year: true

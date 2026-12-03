@@ -15,15 +15,19 @@
               {{ venue_style }}
             {% endif -%}
           >
+            {% assign show_year = true %}
+            {% if site.data.venues[entry.abbr].no_year %}
+              {% assign show_year = false %}
+            {% endif %}
             {% if site.data.venues[entry.abbr].url %}
               <a href="{{ site.data.venues[entry.abbr].url }}">
                 {{- entry.abbr -}}
-                {%- if entry.year %} {{ entry.year }}{% endif -%}
+                {%- if show_year and entry.year %} {{ entry.year }}{% endif -%}
               </a>
             {% else %}
               <div>
                 {{- entry.abbr -}}
-                {% if entry.year %} {{ entry.year }}{% endif %}
+                {% if show_year and entry.year %} {{ entry.year }}{% endif %}
               </div>
             {% endif %}
           </abbr>
