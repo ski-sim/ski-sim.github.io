@@ -298,33 +298,3 @@ ul.task-list input[type="checkbox"] {
     display: flow-root;
   }
 }
-
-// News panel in the right column under the profile
-.profile-news {
-  margin-top: 1.5rem;
-  text-align: left;
-
-  .about-section-heading {
-    margin-top: 0;
-    font-size: 1.25rem;
-  }
-
-  .news {
-    font-size: 0.85rem;
-  }
-
-  .table {
-    th,
-    td {
-      display: block;
-      width: 100%;
-      padding: 0;
-    }
-
-    th {
-      margin-top: 0.5rem;
-      font-size: 0.75rem;
-      color: var(--global-text-color-light);
-    }
-  }
-}
