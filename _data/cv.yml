@@ -72,6 +72,12 @@ cv:
         summary: "IE251: Manufacturing Process Innovation"
 
     Publications:
+      - title: "Noise-Space Reward Alignment for Few-Step Generative Models"
+        authors:
+          - "Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park"
+        publisher: "ICLR 2027"
+        releaseDate: 2027
+
       - title: "Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance"
         authors:
           - "Jiwon Jeong*, Kyuil Sim*, Hyeongyu Kang*, Donghee Han, Jaewoo Lee, Taeyoung Yun, Mun Yong Yi, Jinkyoo Park"
@@ -81,12 +87,6 @@ cv:
       - title: "Noise-Space Safety Corrector for Vision-Language-Action Models"
         authors:
           - "Dohyun Kim, Kyungyoon Jung, Hyeongyu Kang, Taeyoung Yun, Jaewoo Lee, Jeongmin Park, Kyuil Sim, Woocheol Shin, Jinkyoo Park"
-        publisher: "arXiv"
-        releaseDate: 2026
-
-      - title: "Noise-Space Reward Alignment for Few-Step Generative Models"
-        authors:
-          - "Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park"
         publisher: "arXiv"
         releaseDate: 2026
 
