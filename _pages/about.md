@@ -22,9 +22,7 @@ latest_posts:
   enabled: false
 ---
 
-I am an M.S. Student, Graduate School of Industrial & Systems Engineering, KAIST, advised by Prof. Jinkyoo Park in the [System Intelligence Lab](https://silab.kaist.ac.kr/).
-
-I received my B.S. in Industrial Engineering from Hanyang University. I worked with Prof. Jaewook Song at the [Financial Innovation & AnalytiX - FINX Lab](https://finx.hanyang.ac.kr/), focusing on graph-structured problems, particularly algorithm design and problem formulation. During an internship at [SPACEMAP](https://www.spacemap42.com/), I developed satellite collision probability algorithms and shortest-path algorithms for satellite communications.
+I am an M.S. Student, Graduate School of Industrial & Systems Engineering, KAIST, advised by Prof. Jinkyoo Park in the [System Intelligence Lab](https://silab.kaist.ac.kr/). Previously, I worked with Prof. Jaewook Song at the [Financial Innovation & AnalytiX - FINX Lab](https://finx.hanyang.ac.kr/), while also completing an internship on the Product Development Team at [SPACEMAP](https://www.spacemap42.com/).
 
 In real-world optimization settings, problem-specific training data is often <span style="color: rgb(220, 53, 69);">scarce or inaccessible</span>. Motivated by this challenge, I am interested in developing optimization methods that do not rely on problem-specific training data. I believe <span style="color: rgb(13, 110, 253);">sampling-based approaches</span> offer a promising direction toward this goal.
 
