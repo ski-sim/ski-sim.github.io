@@ -1,12 +1,12 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
-cv_pdf: /assets/pdf/Kyuil_Sim_CV.pdf
-cv_format: rendercv # options: rendercv, jsonresume
 description: Curriculum Vitae of Kyuil Sim.
-toc:
-  sidebar: left
 ---
+
+<object data="{{ '/assets/pdf/Kyuil_Sim_CV.pdf' | relative_url }}" type="application/pdf" width="100%" style="height: 90vh; min-height: 600px;">
+  <p>Your browser cannot display the PDF inline. <a href="{{ '/assets/pdf/Kyuil_Sim_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open the PDF in a new tab</a>.</p>
+</object>

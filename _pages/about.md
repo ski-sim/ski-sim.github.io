@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: M.S. Student, Graduate School of Industrial & Systems Engineering, KAIST
+subtitle:
 
 profile:
   align: right
