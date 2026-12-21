@@ -47,12 +47,14 @@ layout: default
     <div class="clearfix about-content">{{ content }}</div>
 
     <!-- News -->
-    {% if page.announcements and page.announcements.enabled %}
-      <h2 class="about-section-heading">
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
-      </h2>
-      {% include news.liquid limit=true %}
-    {% endif %}
+    <div class="about-content">
+      {% if page.announcements and page.announcements.enabled %}
+        <h2 class="about-section-heading">
+          <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
+        </h2>
+        {% include news.liquid limit=true %}
+      {% endif %}
+    </div>
 
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
