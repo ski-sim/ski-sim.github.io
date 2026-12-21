@@ -1,7 +1,13 @@
 - institution: KAIST
   url: https://ie.kaist.ac.kr/
+  degree: "Ph.D., Industrial & Systems Engineering"
+  period: "Feb 2027 – Present"
+  logo: kaist_logo.png
+
+- institution: KAIST
+  url: https://ie.kaist.ac.kr/
   degree: "M.S., Industrial & Systems Engineering"
-  period: "Feb 2025 – Present"
+  period: "Feb 2025 – Feb 2027"
   logo: kaist_logo.png
 
 - institution: Hanyang University
