@@ -22,7 +22,7 @@ latest_posts:
   enabled: false
 ---
 
-I am an PhD Student at [System Intelligence Lab](https://silab.kaist.ac.kr/) in KAIST, advised by Prof. Jinkyoo Park. Previously, I was a intern at [SPACEMAP](https://www.spacemap42.com/) and a research intern at the [Financial Innovation & AnalytiX - FINX Lab](https://finx.hanyang.ac.kr/) with Prof. Jaewook Song.
+I am an PhD Student at [System Intelligence Lab](https://silab.kaist.ac.kr/) in KAIST, advised by Prof. Jinkyoo Park. Previously, I was a intern at [SPACEMAP](https://www.spacemap42.com/) and a research intern at the [FINX Lab](https://finx.hanyang.ac.kr/).
 
 In real-world optimization settings, problem-specific training data is often scarce or inaccessible. Motivated by this challenge, I am interested in developing optimization methods that do not rely on problem-specific training data. I believe sampling-based approaches offer a promising direction toward this goal.
 
