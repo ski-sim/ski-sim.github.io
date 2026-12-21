@@ -391,16 +391,7 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-started-m-s-at-the-graduate-school-of-industrial-amp-amp-systems-engineering-kaist-advised-by-prof-jinkyoo-park",
-          title: 'Started M.S. at the Graduate School of Industrial &amp;amp;amp; Systems Engineering, KAIST, advised...',
-          description: "",
-          section: "News",},{id: "news-paper-accepted-to-neurips-2025-workshop-spigm",
-          title: 'Paper accepted to NeurIPS 2025 Workshop SPIGM!',
-          description: "",
-          section: "News",},{id: "news-2-papers-accepted-to-icml-2026-workshop-spigm",
-          title: '2 papers accepted to ICML 2026 Workshop SPIGM!',
-          description: "",
-          section: "News",},{id: "news-2-papers-accepted-to-neurips-2026",
+            },},{id: "news-2-papers-accepted-to-neurips-2026",
           title: '2 papers accepted to NeurIPS 2026!',
           description: "",
           section: "News",},{id: "news-1-paper-accepted-to-aaai-2027",
