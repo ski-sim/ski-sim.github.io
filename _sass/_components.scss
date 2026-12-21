@@ -259,3 +259,36 @@ ul.task-list input[type="checkbox"] {
 .d2h-diff-table {
   position: relative;
 }
+
+// Social (under profile photo)
+
+.profile-social {
+  margin-top: 0.5rem;
+
+  .contact-icons {
+    font-size: 1.6rem;
+
+    a {
+      margin: 0 0.15rem;
+
+      img {
+        width: 1.5rem;
+        height: 1.5rem;
+        margin-bottom: 0.25rem;
+      }
+
+      svg {
+        width: 1.6rem;
+        height: 1.8rem;
+        margin-bottom: 0.25rem;
+      }
+    }
+  }
+}
+
+// Keep about text in its own column beside the floated profile photo
+@media (min-width: 576px) {
+  .about-content {
+    display: flow-root;
+  }
+}
